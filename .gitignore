@@ -1,0 +1,6 @@
+.DS_Store
+.env
+.env.*
+*.[pP][nN][gG]
+*.[jJ][pP][gG]
+*.[jJ][pP][eE][gG]
